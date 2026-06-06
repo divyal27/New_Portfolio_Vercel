@@ -3,9 +3,9 @@ import { getAllDocs } from "@/features/doc/data/documents"
 
 const allPosts = getAllDocs()
 
-const content = `# chanhdai.com
+const content = `# Divyal Padalkar
 
-> A minimal, pixel-perfect dev portfolio, shadcn registry, and blog to showcase my work as a Design Engineer.
+> DevOps & SRE Engineer building scalable, reliable, and automated cloud systems using Kubernetes, Terraform, and CI/CD pipelines.
 
 - [About](${SITE_INFO.url}/about.md): A quick intro to me, my tech stack, and how to connect.
 - [Experience](${SITE_INFO.url}/experience.md): Highlights from my career and key roles I've taken on.

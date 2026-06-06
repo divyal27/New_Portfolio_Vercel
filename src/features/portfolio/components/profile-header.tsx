@@ -1,27 +1,27 @@
-import { AvatarLights } from "@/features/portfolio/components/avatar-lights"
+import Image from "next/image"
 import { USER } from "@/features/portfolio/data/user"
 
-import { AvatarLightsToggle } from "./avatar-lights-toggle"
-import { ChanhDaiMarkIsometric } from "./chanhdai-mark-isometric"
 import { FlipSentences } from "./flip-sentences"
-import { PronounceMyName } from "./pronounce-my-name"
-import { VerifiedIcon } from "./verified-icon"
 
 export function ProfileHeader() {
   return (
     <div className="screen-line-bottom grid grid-cols-[auto_1fr] grid-rows-[1fr_auto] overflow-y-clip border-x border-line">
-      <div className="col-span-2 p-2 sm:col-span-1 sm:col-start-2 sm:p-4">
-        <ChanhDaiMarkIsometric />
+      <div className="col-span-2 flex items-center justify-end p-3 font-mono text-lg font-bold tracking-tight text-muted-foreground sm:col-span-1 sm:col-start-2 sm:p-4">
+        {`<DP />`}
       </div>
 
       <div className="flex flex-col sm:row-span-2 sm:row-start-1">
         <div className="screen-line-top mt-auto shrink-0 border-r border-line">
-          <AvatarLightsToggle className="group/avatar-lights-toggle mx-0.5 my-0.75 flex outline-none">
-            <AvatarLights
-              className="ring-border ring-offset-background group-focus-visible/avatar-lights-toggle:ring-1 group-focus-visible/avatar-lights-toggle:ring-offset-2"
-              variants={USER.avatarVariants}
+          <div className="mx-0.5 my-0.75 flex">
+            <Image
+              src={USER.avatar}
+              alt={USER.displayName}
+              width={48}
+              height={48}
+              className="size-12 rounded-full object-cover ring-1 ring-border"
+              unoptimized
             />
-          </AvatarLightsToggle>
+          </div>
         </div>
       </div>
 
@@ -31,17 +31,6 @@ export function ProfileHeader() {
             <h1 className="-translate-y-px text-3xl font-semibold tracking-tight">
               {USER.displayName}
             </h1>
-
-            <VerifiedIcon
-              className="size-4.5 text-info select-none"
-              aria-hidden
-            />
-
-            {USER.namePronunciationUrl && (
-              <PronounceMyName
-                namePronunciationUrl={USER.namePronunciationUrl}
-              />
-            )}
           </div>
 
           <FlipSentences className="h-12.5 border-t border-line py-1 pl-4 sm:h-9">

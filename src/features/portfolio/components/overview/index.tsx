@@ -1,5 +1,6 @@
 import { urlToName } from "@/utils/url"
 import {
+  FileDownIcon,
   LinkIcon,
   MapPinIcon,
   MarsIcon,
@@ -7,6 +8,7 @@ import {
   VenusIcon,
 } from "lucide-react"
 
+import { RESUME_URL } from "@/config/site"
 import { USER } from "@/features/portfolio/data/user"
 import type { User } from "@/features/portfolio/types/user"
 
@@ -73,6 +75,24 @@ export function Overview() {
             </IntroItemLink>
           </IntroItemContent>
         </IntroItem>
+
+        {RESUME_URL && (
+          <IntroItem>
+            <IntroItemIcon>
+              <FileDownIcon />
+            </IntroItemIcon>
+            <IntroItemContent>
+              <IntroItemLink
+                href={RESUME_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Resume"
+              >
+                Resume
+              </IntroItemLink>
+            </IntroItemContent>
+          </IntroItem>
+        )}
 
         <IntroItem>
           <IntroItemIcon>{getGenderIcon(USER.gender)}</IntroItemIcon>

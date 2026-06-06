@@ -2,239 +2,134 @@ import type { Project } from "../types/projects"
 
 export const PROJECTS: Project[] = [
   {
-    id: "react-wheel-picker",
-    title: "React Wheel Picker",
+    id: "aiops-log-analyzer",
+    title: "AIOps Log Analyzer",
     period: {
-      start: "05.2025",
+      start: "01.2026",
     },
-    link: "https://react-wheel-picker.chanhdai.com",
+    link: "https://github.com/DivyalPadalkar/aiops-log-analyzer",
     skills: [
-      "Open Source",
-      "React",
-      "TypeScript",
-      "Monorepo",
-      "Turborepo",
-      "pnpm-workspace",
-      "Package Publishing",
-      "NPM Registry",
-      "GitHub Actions",
+      "Python",
+      "Ollama",
+      "Kubernetes",
+      "Prometheus",
+      "Grafana",
+      "AI/ML",
     ],
-    description: `iOS-like wheel picker for React with smooth inertia scrolling and infinite loop support. / Backed by [▲Vercel OSS Program](https://vercel.com/blog/summer-2025-oss-program#react-wheel-picker)
-- Natural touch scrolling with smooth inertia, mouse drag and scroll for desktop
-- Infinite loop scrolling
-- Unstyled core for complete style customization
-- Full keyboard navigation and type-ahead search
-`,
-    logo: "https://assets.chanhdai.com/images/project-logos/react-wheel-picker.svg",
+    description: `AI-powered log analysis platform using Ollama LLMs to detect anomalies, predict failures, and auto-remediate incidents in real-time.`,
     isExpanded: true,
   },
   {
-    id: "chanhdaidotcom",
-    title: "chanhdai.com",
+    id: "chatbot-ui",
+    title: "Chatbot UI",
     period: {
-      start: "01.2025",
+      start: "01.2026",
     },
-    link: "https://github.com/ncdai/chanhdai.com",
+    link: "https://github.com/DivyalPadalkar/chatbot-ui",
     skills: [
-      "Open Source",
-      "Next.js 16",
-      "Tailwind CSS v4",
-      "Radix UI",
-      "Base UI",
-      "Motion",
-      "shadcn/ui",
-      "shadcn registry",
-      "Vercel",
+      "React",
+      "TypeScript",
+      "Docker",
+      "Kubernetes",
+      "FastAPI",
     ],
-    description: "A pixel-perfect dev portfolio and shadcn registry.",
-    logo: "https://assets.chanhdai.com/images/project-logos/chanhdaidotcom.svg",
+    description: `Production-ready conversational AI interface with streaming responses, session management, and deployment via Docker + Kubernetes.`,
   },
   {
-    id: "quaricdotcom",
-    title: "quaric.com",
+    id: "ecommerce-microservices",
+    title: "Ecommerce Microservices",
     period: {
       start: "03.2024",
     },
-    link: "https://quaric.com",
+    link: "https://github.com/DivyalPadalkar/ecommerce-microservices",
     skills: [
-      "Company Project",
-      "Next.js 15",
-      "Tailwind CSS v3",
-      "shadcn/ui",
-      "Strapi 5",
-      "VNPAY-QR",
+      "Go",
       "Docker",
-      "Docker Compose",
-      "NGINX",
+      "Kubernetes",
+      "ArgoCD",
+      "AWS EKS",
     ],
-    logo: "https://assets.chanhdai.com/images/project-logos/quaricdotcom.svg",
+    description: `Cloud-native ecommerce platform with 5+ microservices, ArgoCD GitOps deployment, service mesh, and distributed tracing on AWS EKS.`,
   },
   {
-    id: "zadark",
-    title: "ZaDark",
+    id: "self-healing-cicd-pipeline",
+    title: "Self-Healing CI/CD Pipeline",
     period: {
-      start: "01.2022",
+      start: "01.2025",
     },
-    link: "https://zadark.com",
+    link: "https://github.com/DivyalPadalkar/self-healing-cicd-pipeline",
     skills: [
-      "Pet Project",
-      "Open Source",
-      "Browser Extension",
-      "CLI",
-      "Docusaurus 3",
+      "Jenkins",
+      "Terraform",
+      "ArgoCD",
+      "GitHub Actions",
+      "Ansible",
     ],
-    description: `ZaDark adds Dark Mode, anti-peeking, customizable fonts, backgrounds, and more to Zalo Web and PC.
-- Earned 10M+ VND in net sales from a paid Safari Extension*
-- 80k+ downloads on SourceForge* (awarded Community Leader badge by SourceForge)
-- 30k+ active users via Chrome Web Store*
-- Bronze Medal — 10th Design, Manufacturing, and Application Award 2022
-
-<p class="text-muted-foreground">* Peak metrics.</p>
-`,
-    logo: "https://assets.chanhdai.com/images/project-logos/zadark.svg",
+    description: `Intelligent pipeline that detects build failures, auto-rollbacks via ArgoCD, sends Slack alerts, and re-triggers jobs using Jenkins + Terraform.`,
   },
   {
-    id: "qabox",
-    title: "QABox",
+    id: "resume-builder",
+    title: "Resume Builder",
     period: {
-      start: "07.2023",
-      end: "07.2023",
+      start: "01.2025",
     },
-    link: "https://github.com/ncdai/qabox",
+    link: "https://github.com/divyal27/resume-builder",
     skills: [
-      "University Project",
-      "PHP",
-      "MySQL",
-      "MVC",
-      "Docker",
-      "Docker Compose",
+      "AI",
+      "Gemini",
+      "Next.js",
+      "TypeScript",
+      "Vercel",
     ],
-    description:
-      "- Course: Distributed Applications — FIT@HCMUS\n- Project Score: 10/10\n- Source Code: https://github.com/ncdai/qabox",
+    description: `AI-powered resume builder with Gemini AI for smart, customizable resume creation.`,
   },
   {
-    id: "taskbox",
-    title: "TaskBox",
+    id: "devsecops-ai-project",
+    title: "DevSecOps AI Project",
     period: {
-      start: "07.2023",
-      end: "07.2023",
+      start: "03.2025",
     },
-    link: "https://github.com/ncdai/taskbox",
+    link: "https://github.com/divyal27/devsecops-ai-project",
     skills: [
-      "University Project",
-      "PHP",
-      "MySQL",
-      "MVC",
-      "Docker",
-      "Docker Compose",
+      "DevSecOps",
+      "Security",
+      "AI",
+      "CI/CD",
+      "Shell",
     ],
-    description:
-      "- Course: Distributed Applications — FIT@HCMUS\n- Project Score: 10/10\n- Source Code: https://github.com/ncdai/taskbox",
+    description: `DevSecOps pipeline integrating AI-driven security scanning and compliance checks.`,
   },
   {
-    id: "daichat-app",
-    title: "DaiChat App",
+    id: "jenkins-ansible-pipeline",
+    title: "Jenkins Ansible Pipeline",
     period: {
-      start: "07.2020",
-      end: "07.2020",
+      start: "02.2025",
     },
-    link: "https://www.youtube.com/watch?v=H5U3J_W1low",
-    skills: ["University Project", "Java", "Java Swing", "Java Networking"],
-    description: `- Course: Java Application Programming — FIT@HCMUS
-- Requirement: Developed a real-time chat application using Java technologies
-- Project Score: 10/10
-- Source Code:
-  - Server: https://github.com/ncdai/ltudjava-summer2020-chatapp_server
-  - Client: https://github.com/ncdai/ltudjava-summer2020-chatapp_client`,
-  },
-  {
-    id: "qlsv-app",
-    title: "QLSV App",
-    period: {
-      start: "06.2020",
-      end: "06.2020",
-    },
-    link: "https://www.youtube.com/watch?v=tG9SZEBrwog",
-    skills: ["University Project", "Java", "Java Swing", "Hibernate", "MySQL"],
-    description: `- Course: Java Application Programming — FIT@HCMUS
-- Requirement: Built a student management system with role-based functionalities using Java technologies
-- Project Score: 10/10
-- Source Code: https://github.com/ncdai/ltudjava-summer2020-hibernate`,
-  },
-  {
-    id: "penphy",
-    title: "Penphy",
-    period: {
-      start: "01.2019",
-      end: "08.2019",
-    },
-    link: "https://www.youtube.com/watch?v=EdU7rUO-UA4",
-    skills: ["Startup Project", "JavaScript", "React Native"],
-    description: "2nd Prize — Business Startup Competition 2019",
-  },
-  {
-    id: "unlimitedstudy",
-    title: "UnlimitedStudy",
-    period: {
-      start: "01.2017",
-      end: "08.2018",
-    },
-    link: "https://muctim.tuoitre.vn/cong-cu-ho-tro-viec-day-va-hoc-55107.htm",
+    link: "https://github.com/divyal27/jenkins-ansible-pipeline",
     skills: [
-      "National Competition",
-      "Creative Software",
-      "PHP",
-      "Laravel 4",
-      "MySQL",
-      "jQuery",
-      "Bootstrap 3",
+      "Jenkins",
+      "Ansible",
+      "Automation",
+      "HCL",
     ],
-    description: `UnlimitedStudy is a website that provides teaching and learning support tools for teachers and students.
-- 3rd Prize — National Science and Engineering Fair 2018 (ViSEF)
-- 1st Prize — Can Tho City Science and Engineering Fair 2018
-- 3rd Prize — National Young Informatics Contest 2018
-- 2nd Prize — Can Tho City Youth and Children’s Creativity Contest 2018
-- 3rd Prize — Can Tho City Young Informatics Contest 2018
-- Reached 7k+ users, mainly high school students in Can Tho City
-- Pilot implemented in high schools across Can Tho City with English quizzes, supervised by English subject specialists from the Can Tho City Department of Education and Training`,
+    description: `Jenkins pipeline automation with Ansible for configuration management and deployment.`,
   },
   {
-    id: "dmessage",
-    title: "DMessage",
+    id: "awesome-llm-apps",
+    title: "Awesome LLM Apps",
     period: {
-      start: "05.2017",
-      end: "05.2017",
+      start: "01.2025",
+      end: "12.2025",
     },
-    link: "https://github.com/ncdai/DMessage",
+    link: "https://github.com/divyal27/awesome-llm-apps",
     skills: [
-      "Self-learning Project",
-      "Pet Project",
-      "Express.js",
-      "Socket.io",
-      "MongoDB",
-      "Mongoose ODM",
+      "LLM",
+      "AI Agents",
+      "RAG",
+      "OpenAI",
+      "Anthropic",
+      "Gemini",
     ],
-    description:
-      "A Messenger clone built to practice real-time communication using Socket.IO. This project showcases my self-learning journey in implementing WebSockets for instant messaging.",
-  },
-  {
-    id: "study-english",
-    title: "Study English",
-    period: {
-      start: "11.2016",
-      end: "12.2017",
-    },
-    link: "https://www.youtube.com/watch?v=OYgugvjqU4A",
-    skills: [
-      "National Competition",
-      "Creative Software",
-      "PHP",
-      "Laravel 4",
-      "MySQL",
-    ],
-    description: `Study English is a free, mobile-friendly website for high school English learning, offering vocabulary, quizzes, listening practice, and more.
-- Consolation Prize — National Youth and Children’s Creativity Contest 2016
-- 1st Prize — Can Tho City Youth and Children’s Creativity Contest 2016
-- Consolation Prize — Can Tho City Young Informatics Contest 2016`,
+    description: `Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and open-source models.`,
   },
 ]

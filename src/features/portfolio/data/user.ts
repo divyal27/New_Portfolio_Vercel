@@ -1,64 +1,65 @@
 import type { User } from "@/features/portfolio/types/user"
 
 export const USER: User = {
-  firstName: "Chánh Đại",
-  lastName: "Nguyễn",
-  displayName: "Chánh Đại",
-  username: "ncdai",
+  firstName: "Divyal",
+  lastName: "Padalkar",
+  displayName: "Divyal Padalkar",
+  username: "divyal27",
   gender: "male",
   pronouns: "he/him",
-  bio: "Creating with code. Small details matter.",
+  bio: "DevOps & SRE Engineer building scalable, reliable, and automated cloud systems",
   flipSentences: [
-    "Creating with code. Small details matter.",
-    "Design Engineer",
-    "Open Source Contributor",
+    "DevOps Engineer",
+    "SRE Engineer",
+    "Cloud Architect",
+    "Infrastructure Automator",
   ],
-  address: "Ho Chi Minh City, Viet Nam",
-  phoneNumber: "Kzg0Nzc3ODg4MTQ4", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
-  email: "ZGFpQGNoYW5oZGFpLmNvbQ==", // base64 encoded
-  website: "https://chanhdai.com",
-  jobTitle: "Design Engineer",
+  address: "Pune, India",
+  phoneNumber: "KzkxNzQ5ODg0MTUyOA==", // base64 encoded "+917498841528"
+  email: "ODg4ZGl2eWFsLjNAZ21haWwuY29t", // base64 encoded "888divyal.3@gmail.com"
+  website: "https://portfolio-vercel-divyal-s.vercel.app",
+  jobTitle: "DevOps & SRE Engineer",
   jobs: [
     {
-      title: "Design Engineer",
-      company: "shadcncraft",
-      website: "https://shadcncraft.com?atp=ncdai",
-      experienceId: "shadcncraft",
+      title: "DevOps Intern",
+      company: "Hisan Labs",
+      website: "https://hisanlabs.com",
+      experienceId: "hisanlabs",
     },
     {
-      title: "Founder",
-      company: "Quaric",
-      website: "https://quaric.com",
-      experienceId: "quaric",
+      title: "Full Stack Intern",
+      company: "Widesoftech",
+      website: "https://widesoftech.com",
+      experienceId: "widesoftech",
     },
   ],
   about: `
-- I’m Chánh Đại (call me Dai) — a Design Engineer with 5+ years of experience, known for pixel-perfect execution and an obsessive attention to detail.
-- Passionate about exploring new technologies and turning ideas into reality through polished, thoughtfully crafted projects.
-- Creator of [chanhdai.com](https://github.com/ncdai/chanhdai.com) (1.9k stars), [React Wheel Picker](https://react-wheel-picker.chanhdai.com) (24k+ weekly downloads, ▲Vercel OSS Program), and [ZaDark](https://zadark.com) (80k+ downloads, 30k+ users) — peak metrics.
+- Engineering student by degree, reliability engineer by mindset.
+- I'm Divyal Padalkar, based in Pune, currently pursuing B.E. Computer Engineering at SPPU while gaining real-world exposure through a DevOps internship at Hisan Labs. I've also built full-stack products — including InternMeets, a live platform connecting students with opportunities.
+- My focus has shifted from building features to building systems — monitoring, alerting, incident response, and the practices that keep services running at scale. I'm drawn to the SRE discipline because it treats reliability as an engineering problem, not a firefighting exercise.
+- I thrive at the intersection of development and operations, and I'm actively targeting SRE and DevOps roles where I can grow with production systems from day one.
 `,
-  avatar: "https://assets.chanhdai.com/images/chanhdai-avatar-ghibli.webp",
+  avatar: "https://avatars.githubusercontent.com/u/105364742?v=4",
   avatarVariants: {
-    lightOff: "https://assets.chanhdai.com/images/avatar-light-off.webp",
-    lightOn: "https://assets.chanhdai.com/images/avatar-light-on.webp",
-    darkOff: "https://assets.chanhdai.com/images/avatar-dark-off.webp",
-    darkOn: "https://assets.chanhdai.com/images/avatar-dark-on.webp",
+    lightOff: "https://avatars.githubusercontent.com/u/105364742?v=4",
+    lightOn: "https://avatars.githubusercontent.com/u/105364742?v=4",
+    darkOff: "https://avatars.githubusercontent.com/u/105364742?v=4",
+    darkOn: "https://avatars.githubusercontent.com/u/105364742?v=4",
   },
-  ogImage:
-    "https://assets.chanhdai.com/images/screenshot-og-image-dark.png?t=1778602757",
-  namePronunciationUrl: "https://assets.chanhdai.com/audio/chanhdai.mp3",
-  timeZone: "Asia/Ho_Chi_Minh",
+  ogImage: "https://avatars.githubusercontent.com/u/105364742?v=4",
+  namePronunciationUrl: "",
+  timeZone: "Asia/Kolkata",
   keywords: [
-    "ncdai",
-    "nguyenchanhdai",
-    "nguyen chanh dai",
-    "chanhdai",
-    "chanh dai",
-    "iamncdai",
-    "quaric",
-    "zadark",
-    "nguyễn chánh đại",
-    "chánh đại",
+    "divyal27",
+    "divyal padalkar",
+    "devops",
+    "sre",
+    "kubernetes",
+    "terraform",
+    "cloud",
+    "aws",
+    "docker",
+    "ci-cd",
   ],
-  dateCreated: "2023-10-20", // YYYY-MM-DD
+  dateCreated: "2025-01-01", // YYYY-MM-DD
 }
